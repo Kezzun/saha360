@@ -1,0 +1,98 @@
+{
+  "collections": {
+    "workOrders": {
+      "type": "document",
+      "fields": {
+        "isemriNo": "string",
+        "mahalle": "string",
+        "sokak": "string",
+        "binaNo": "string",
+        "kayitTarihi": "string",
+        "cevapTarihi": "string",
+        "cagriTuru": "string",
+        "faaliyetKodu": "string",
+        "faaliyetAciklamasi": "string",
+        "onaylayan": "string",
+        "konum": "string",
+        "foto1": "string",
+        "foto2": "string",
+        "foto3": "string",
+        "mukerrer": "boolean",
+        "iptal": "boolean",
+        "durum": "string"
+      },
+      "rules": [
+        { "allow": "read, write", "condition": "true" }
+      ]
+    },
+    "users": {
+      "type": "document",
+      "fields": {
+        "name": "string",
+        "phone": "string",
+        "role": "string",
+        "allowedPages": "array"
+      },
+      "rules": [
+        { "allow": "read, write", "condition": "true" }
+      ]
+    },
+    "config": {
+      "type": "document",
+      "fields": {
+        "checked_groups": "array"
+      },
+      "rules": [
+        { "allow": "read, write", "condition": "true" }
+      ]
+    },
+    "bilgiler_data": {
+      "type": "document",
+      "fields": {
+        "isBaslangicTarihi": "string",
+        "hakedisTarihi": "string",
+        "isinBitisTarihi": "string",
+        "sozlesmeBedeli": "string",
+        "fiyatFarkiEndeksi": "string",
+        "gunlukKullanilanBedel": "string"
+      },
+      "rules": [
+        { "allow": "read, write", "condition": "true" }
+      ]
+    },
+    "poz_list": {
+      "type": "document",
+      "fields": {
+        "pozNo": "string",
+        "pozAciklama": "string",
+        "toplamKesif": "string",
+        "arnavutkoy": "string",
+        "sultangazi": "string",
+        "gaziosmanpasa": "string",
+        "yukleniciFiyati": "string",
+        "iskiFiyati": "string"
+      },
+      "rules": [
+        { "allow": "read, write", "condition": "true" }
+      ]
+    },
+    "poz_icmal": {
+      "type": "document",
+      "fields": {
+        "hakedisData": "map"
+      },
+      "rules": [
+        { "allow": "read, write", "condition": "true" }
+      ]
+    },
+    "gorevlendirme": {
+      "type": "document",
+      "fields": {
+        "hakedisData": "map"
+      },
+      "rules": [
+        { "allow": "read, write", "condition": "true" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "İSKİ Rapor",
+  "description": "İSKİ Hakediş ve Altyapı İş Emirleri Yönetimi, PDF Veri Yükleme, Mükerrer Taraması ve Raporlama Portalı",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
